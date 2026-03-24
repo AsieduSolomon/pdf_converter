@@ -92,7 +92,13 @@ st.markdown("""
 """)
 
 
-
+# requirements.txt content below (for reference)
+requirements_txt = """
+streamlit
+pdf2docx
+python-docx
+docx2pdf
+"""
 
 st.download_button(
     label="Download requirements.txt",
